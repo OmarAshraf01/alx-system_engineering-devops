@@ -22,4 +22,4 @@ chmod +x 0x00-shell_basics/0-current_working_directory
 
 ## Note
 
-Coursework. Two leftovers are committed by accident and should be ignored: a vim swap file in `0x00-shell_basics` and a `school.mgc` file compiled for one of the `file` tasks.
+Coursework. Three leftovers are committed by accident and should be ignored: a vim swap file in `0x00-shell_basics`, another in `0x01-shell_permissions`, and a `school.mgc` file compiled for one of the `file` tasks.
